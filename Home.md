@@ -9,6 +9,6 @@ Welcome to the prj666 wiki!
 * Hosting environment
 * Architecture MVC
 * Methodology Class diagrams
-* Database overview ERD diagrmas
+* Database overview ERD diagrams
 * Website tech stacks
 * How to setup website
