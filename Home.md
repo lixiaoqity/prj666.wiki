@@ -1,14 +1,14 @@
 Welcome to the prj666 wiki!
 1. User manual
-> Main features of website
-> User features
-> Website layout
+* Main features of website
+* User features
+* Website layout
 2. Admin manual
-> Admin features
+* Admin features
 3. Maintenance guide
-> Hosting environment
-> Architecture
-> Methodology
-> Database overview
-> Website tech stacks
-> How to setup website
+* Hosting environment
+* Architecture
+* Methodology
+* Database overview
+* Website tech stacks
+* How to setup website
