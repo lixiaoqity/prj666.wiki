@@ -7,8 +7,8 @@ Welcome to the prj666 wiki!
 * Admin features
 3. Maintenance guide
 * Hosting environment
-* Architecture
-* Methodology
-* Database overview
+* Architecture MVC
+* Methodology Class diagrams
+* Database overview ERD diagrmas
 * Website tech stacks
 * How to setup website
