@@ -16,10 +16,10 @@ To setup the domainname, please go to your domain admin webpage, make the A Reco
 We use Nodejs as our backend, Angular as frontend, MySQL database.
 * How to setup website
 To setup this website, 
-- Install mysql and setup the database.
-- Make sure the firewall is setted up and port 80 is open.
-- clone the code to the server
-- Start the backend: `cd backend && npm install && npm start`
-- Start the frontend: `cd frontend && npm install && ng serve`
+    - Install mysql and setup the database.
+    - Make sure the firewall is setted up and port 80 is open.
+    - clone the code to the server
+    - Start the backend: `cd backend && npm install && npm start`
+    - Start the frontend: `cd frontend && npm install && ng serve`
 
 
