@@ -1,32 +1,32 @@
 Welcome to the prj666 wiki!
 
-# [User Manual](https://github.com/lixiaoqity/prj666/wiki/User-Manual)
+## [User Manual](https://github.com/lixiaoqity/prj666/wiki/User-Manual)
 
 * Main features of website
 * User features
 * Website layout
-#  [Admin Manual](https://github.com/lixiaoqity/prj666/wiki/Admin-Manual)
+##  [Admin Manual](https://github.com/lixiaoqity/prj666/wiki/Admin-Manual)
 
 * Admin features
 
-# [Maintenance Manual](https://github.com/lixiaoqity/prj666/wiki/Maintenance-Manual)
+## [Maintenance Manual](https://github.com/lixiaoqity/prj666/wiki/Maintenance-Manual)
 
-* Hosting environment
+## Hosting environment
 
 This website can host at any Linux machine. For our development envirment, we use Ubuntu 18.04 which hosting at Azure. The database is a MySQL(mariadb) relational database which is host on the Ubuntu server.
 
 To setup the domain name, please go to your domain admin webpage, make the A Record point to the Ubuntu server's public address which can be found on the host website.
 
-# Architecture MVC
+## Architecture MVC
 
-# Methodology Class diagrams
+## Methodology Class diagrams
 
-# Database overview ERD diagrams
+## Database overview ERD diagrams
 
-# Website tech stacks
+## Website tech stacks
 We use Nodejs as our backend, Angular as frontend, MySQL database.
 
-# How to setup website
+## How to setup website
 
 To setup this website, 
     - Install mysql and setup the database.
