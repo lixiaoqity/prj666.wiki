@@ -7,8 +7,11 @@ Welcome to the prj666 wiki!
 * Admin features
 3. [Maintenance Manual](https://github.com/lixiaoqity/prj666/wiki/Maintenance-Manual)
 * Hosting environment
+
 This website can host at any Linux machine. For our development envirment, we use Ubuntu 18.04 which hosting at Azure. The database is a MySQL(mariadb) relational database which is host on the Ubuntu server.
+
 To setup the domainname, please go to your domain admin webpage, make the A Record point to the Ubuntu server's public address which can be found on the host website.
+
 * Architecture MVC
 * Methodology Class diagrams
 * Database overview ERD diagrams
