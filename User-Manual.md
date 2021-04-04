@@ -26,12 +26,15 @@ Update Profile
 
 
 Home Page
+Welcome page with a banner slider as well as a featured product section, users could go to the product page by clicking the product image.
 
 
 ![](https://github.com/lixiaoqity/prj666/blob/master/img/Home_page.png)
 
 
 Product Page
+The product page contains a category list that could navigate the user to the product category directly.
+
 
 
 ![](https://github.com/lixiaoqity/prj666/blob/master/img/Product_page.png)
