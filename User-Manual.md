@@ -31,11 +31,16 @@ Home Page
 ![](https://github.com/lixiaoqity/prj666/blob/master/img/Home_page.png)
 
 
-
 Product Page
 
 
 ![](https://github.com/lixiaoqity/prj666/blob/master/img/Product_page.png)
+
+
+Product Detail
+
+
+![](https://github.com/lixiaoqity/prj666/blob/master/img/Product_detail.png)
 
 
 Shopping Cart
