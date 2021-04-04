@@ -26,6 +26,7 @@ Update Profile
 
 
 Home Page
+
 Welcome page with a banner slider as well as a featured product section, users could go to the product page by clicking the product image.
 
 
@@ -33,6 +34,7 @@ Welcome page with a banner slider as well as a featured product section, users c
 
 
 Product Page
+
 The product page contains a category list that could navigate the user to the product category directly.
 
 
