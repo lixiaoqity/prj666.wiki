@@ -24,4 +24,14 @@ To setup this website,
     - Start the backend: `cd backend && npm install && npm start`
     - Start the frontend: `cd frontend && npm install && ng serve`
 
-## How to deploy website 
+## How to deploy website
+In order to deploy the website, it is best to follow Microsoft's deployment guidelines.
+[Create a Node.js web app in Azure](https://docs.microsoft.com/en-us/azure/app-service/quickstart-nodejs?pivots=platform-windows)
+This will give a quick overview of creating a web app and deploying it onto Azure.
+The main steps are:
+1. Create a Azure account
+2. Create a new web app server
+3. Using Visual Studio Code and with the root directory of the project open, install the Azure extension.
+4. Sign in to the Azure extension on Visual Studio Code.
+5. From there, deploy the backend first.
+6. Deploy the frontend.
