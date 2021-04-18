@@ -1,4 +1,4 @@
-# Maintenance Manual
+# Admin/Maintenance Manual
 The application has built in Admin functionality.
 
 ## Admin Login
