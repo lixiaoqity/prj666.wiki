@@ -1,29 +1,21 @@
 Maintenance Manual
 
-# Backup the datebase
-
-# Recover from a backup
-
-# Backup Server
-
-# Recover the server from a backup
-
-## Hosting environment
+# Hosting environment
 
 This website can host at any Linux machine. For our development envirment, we use Ubuntu 18.04 which hosting at Azure. The database is a MySQL(mariadb) relational database which is host on the Ubuntu server.
 
 To setup the domain name, please go to your domain admin webpage, make the A Record point to the Ubuntu server's public address which can be found on the host website.
 
-## Architecture MVC
+# Architecture MVC
 
-## Methodology Class diagrams
+# Methodology Class diagrams
 
-## Database overview ERD diagrams
+# Database overview ERD diagrams
 
-## Website tech stacks
+# Website tech stacks
 We use Nodejs as our backend, Angular as frontend, MySQL database.
 
-## How to setup website
+# How to setup website
 
 To setup this website, 
     - Install mysql and setup the database.
@@ -31,3 +23,5 @@ To setup this website,
     - clone the code to the server
     - Start the backend: `cd backend && npm install && npm start`
     - Start the frontend: `cd frontend && npm install && ng serve`
+
+# How to deploy website 
